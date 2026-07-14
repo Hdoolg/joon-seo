@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>푸른 섬, 제주를 만나다</title>
+    <style>
+        /* 기본 스타일 리셋 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Malgun Gothic', sans-serif;
+        }
+
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        /* 헤더 영역 */
+        header {
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.6);
+        }
+
+        /* 컨테이너 */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* 섹션 제목 */
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: #006699;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 50px;
+            height: 3px;
+            background-color: #ff9900;
+            margin: 10px auto 0;
+        }
+
+        /* 그리드 레이아웃 (소개 및 관광지) */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .card-content p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        /* 제주 특징 소개 섹션 */
+        .intro-text {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+
+        /* 푸터 영역 */
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 20px 10px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 헤더 (메인 배너) -->
+    <header>
+        <h1>환상의 섬, 제주도</h1>
+        <p>에메랄드빛 바다와 신비로운 자연이 살아 숨 쉬는 곳</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- 제주도 소개 -->
+        <section>
+            <h2 class="section-title">제주도를 소개합니다</h2>
+            <p class="intro-text">
+                대한민국 남해에 위치한 화산섬 제주는 유네스코 세계자연유산으로 등재될 만큼 독보적인 아름다움을 간직한 곳입니다. 
+                웅장한 한라산을 중심으로 푸른 바다, 바람, 그리고 따뜻한 사람들이 어우러져 사계절 언제 찾아도 특별한 매력을 선사합니다.
+            </p>
+        </section>
+
+        <!-- 대표 명소 3선 -->
+        <section>
+            <h2 class="section-title">대표 추천 관광지</h2>
+            <div class="grid">
+                
+                <!-- 카드 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1590418606746-018840f9cd0f?auto=format&fit=crop&w=500&q=80" alt="성산일출봉">
+                    <div class="card-content">
+                        <h3>성산일출봉</h3>
+                        <p>바다 위에 솟아오른 거대한 사발 모양의 화산구입니다. 이곳에서 바라보는 푸른 바다와 떠오르는 일출은 평생 잊지 못할 감동을 선사합니다.</p>
+                    </div>
+                </div>
+
+                <!-- 카드 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1612871689353-cacf569a86b6?auto=format&fit=crop&w=500&q=80" alt="한라산">
+                    <div class="card-content">
+                        <h3>한라산 국립공원</h3>
+                        <p>해발 1,947.06m로 남한에서 가장 높은 산입니다. 계절에 따라 변화무쌍하게 옷을 갈아입는 한라산은 등산객들에게 최고의 명소입니다.</p>
+                    </div>
+                </div>
+
+                <!-- 카드 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=500&q=80" alt="협재해수욕장">
+                    <div class="card-content">
+                        <h3>협재해수욕장</h3>
+                        <p>투명하고 맑은 에메랄드빛 바다와 하얀 모래사장이 끝없이 펼쳐진 곳입니다. 정면에 보이는 비양도와 낙조가 어우러져 이국적인 풍경을 자아냅니다.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- 푸터 -->
+    <footer>
+        <p>&copy; 2026 아름다운 제주도 여행 가이드. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
